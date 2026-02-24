@@ -40,7 +40,7 @@ src/
 
 ```bash
 git clone https://github.com/arigavincent/ariga-backend-scaffold
-cd node-express-backend-scaffold
+cd ariga-backend-scaffold
 ```
 
 ### 2️⃣ Run the generator
