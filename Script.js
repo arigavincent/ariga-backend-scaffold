@@ -3,11 +3,10 @@ const path = require('path');
 
 const projectName = process.argv[2];
 
-if(!projectName){
-    console.log("You Didn't Provide A Project Name");
-    console.log("Sample Usage Is node Script.js ProjectName");
-    
-    
+if (!projectName) {
+  console.log("You Didn't Provide A Project Name");
+  console.log("Sample Usage Is node Script.js ProjectName");
+  process.exit(1);
 }
  console.log(`Creating Project ${projectName}`);
  
@@ -42,4 +41,4 @@ files.forEach(file => {
     
 });
 
-console.log("✅ Backend structure created successfully!");
+console.log(" Backend structure created successfully!");
