@@ -39,7 +39,7 @@ src/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/node-express-backend-scaffold.git
+git clone https://github.com/arigavincent/ariga-backend-scaffold
 cd node-express-backend-scaffold
 ```
 
